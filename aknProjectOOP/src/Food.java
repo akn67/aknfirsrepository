@@ -1,9 +1,19 @@
 public class Food {
-    int coast;
-    String name;
+    private int coast;
+    private String name;
 
-    public Food(String name, int coast) {
+    public void setName(String name) {
         this.name = name;
+    }
+    public void setCoast(int coast) {
         this.coast = coast;
     }
+
+    public String getName() {
+        return this.name;
+    }
+    public int getCoast() {
+        return this.coast;
+    }
 }
+
